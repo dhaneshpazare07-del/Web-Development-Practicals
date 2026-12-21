@@ -1,1 +1,4 @@
-# Web-Development-Practicals
+- **Developer:** Dhanesh Pazare
+- **ERP:** RU-26-02316
+- **SECTION:** 1A2
+- **Course & Branch:** Btech CSE Core
